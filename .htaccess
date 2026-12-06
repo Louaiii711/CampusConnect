@@ -1,0 +1,8 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^api/.*$ api.php [L,QSA]
+</IfModule>
+
+<FilesMatch "\.(db|sqlite|sqlite3|sql)(-journal|-wal|-shm)?$">
+    Require all denied
+</FilesMatch>
